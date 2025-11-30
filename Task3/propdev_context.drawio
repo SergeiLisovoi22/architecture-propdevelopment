@@ -1,0 +1,129 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram id="propdev-context-v3" name="Context C4 - Smart Home extended">
+    <mxGraphModel dx="1409" dy="956" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GGcKikW5KKyxDSg_N_Be-1" value="" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="410" width="310" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="propdev-boundary" value="PropDevelopment&#xa;[Software System]" style="rounded=1;fontSize=12;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;align=left;verticalAlign=top;labelBackgroundColor=none;spacingTop=10;spacingLeft=10;" parent="1" vertex="1">
+          <mxGeometry x="480" y="200" width="640" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="propdev-label" value="Продажи: витрина, client-mart-app, client-tour-app&#xa;ЖКУ: tenant-core-app, мобильное приложение собственников&#xa;CRM: client-crm-app, CRM по собственникам&#xa;Финансы и данные: accountant-service-1, DWH/BI" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="propdev-boundary" vertex="1">
+          <mxGeometry x="40" y="60" width="560" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="person-client" value="Клиент&#xa;[Person]" style="shape=mxgraph.c4.person2;html=1;fontSize=11;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="80" y="140" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="person-tenant" value="Собственник&#xa;[Person]" style="shape=mxgraph.c4.person2;html=1;fontSize=11;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="80" y="340" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="person-manager" value="Менеджер&#xa;[Person]" style="shape=mxgraph.c4.person2;html=1;fontSize=11;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="80" y="540" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="person-accountant" value="Бухгалтер&#xa;[Person]" style="shape=mxgraph.c4.person2;html=1;fontSize=11;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="1210" y="740" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-uk" value="Поставщик ресурсов ЖКХ&#xa;[Software System]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" parent="1" vertex="1">
+          <mxGeometry x="1200" y="120" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-pay" value="Платёжная система&#xa;[Software System]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" parent="1" vertex="1">
+          <mxGeometry x="1200" y="220" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-gov" value="Госорганы / СМЭВ&#xa;[Software System]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" parent="1" vertex="1">
+          <mxGeometry x="1200" y="320" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-smart-home" value="Партнёр &quot;Умный дом&quot;&#xa;[Software System]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#ffe6cc;fontColor=#000000;strokeColor=#d79b00;arcSize=10;" parent="1" vertex="1">
+          <mxGeometry x="1200" y="430" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-intercom" value="Интеллектуальный домофон&#xa;[Capability / Service]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff9e6;fontColor=#000000;strokeColor=#d79b00;arcSize=10;" parent="1" vertex="1">
+          <mxGeometry x="1200" y="530" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-barrier" value="Интеллектуальный шлагбаум&#xa;[Capability / Service]" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;fillColor=#fff9e6;fontColor=#000000;strokeColor=#d79b00;arcSize=10;" parent="1" vertex="1">
+          <mxGeometry x="1200" y="620" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-client-propdev" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="person-client" target="propdev-boundary" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-client-propdev-label" value="Подбор и бронирование жилья, онлайн-сделка (веб, мобильные сервисы продаж)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-client-propdev" vertex="1" connectable="0">
+          <mxGeometry x="0.5" y="-1" relative="1" as="geometry">
+            <mxPoint x="33" y="-41" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-tenant-propdev" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="person-tenant" target="propdev-boundary" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-tenant-propdev-label" value="Личный кабинет через мобильное приложение собственника&#xa;Оплата ЖКУ, управление &quot;Умным домом&quot;, домофоном и шлагбаумом" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-tenant-propdev" vertex="1" connectable="0">
+          <mxGeometry x="0.5" y="-1.2" relative="1" as="geometry">
+            <mxPoint x="-17" y="-241" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-manager-propdev" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="person-manager" target="propdev-boundary" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-manager-propdev-label" value="CRM, управление объектами и правами доступа, онлайн-сделки" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-manager-propdev" vertex="1" connectable="0">
+          <mxGeometry x="0.5" y="-1" relative="1" as="geometry">
+            <mxPoint x="-12" y="154" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-accountant-propdev" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="person-accountant" target="propdev-boundary" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-accountant-propdev-label" value="Финансовый учёт, отчётность" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-accountant-propdev" vertex="1" connectable="0">
+          <mxGeometry x="0.5" y="-1" relative="1" as="geometry">
+            <mxPoint x="319" y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-propdev-uk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="propdev-boundary" target="ext-uk" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-propdev-uk-label" value="Информация по ЖКУ, состояние дома, начисления" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-propdev-uk" vertex="1" connectable="0">
+          <mxGeometry x="0.5" y="-1" relative="1" as="geometry">
+            <mxPoint x="129" y="-62" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-propdev-pay" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="propdev-boundary" target="ext-pay" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-propdev-pay-label" value="Обработка онлайн-платежей" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-propdev-pay" vertex="1" connectable="0">
+          <mxGeometry x="0.5" y="-1" relative="1" as="geometry">
+            <mxPoint x="79" y="-67" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-propdev-gov" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="propdev-boundary" target="ext-gov" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-propdev-gov-label" value="Онлайн-сделки, регистрация прав, проверки" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-propdev-gov" vertex="1" connectable="0">
+          <mxGeometry x="0.5" y="-1" relative="1" as="geometry">
+            <mxPoint x="113" y="-51" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-propdev-smart-home" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="propdev-boundary" target="ext-smart-home" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-propdev-smart-home-label" value="Интеграция с платформой &quot;Умный дом&quot;: управление доступом, обмен событиями" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-propdev-smart-home" vertex="1" connectable="0">
+          <mxGeometry x="0.5" y="-1" relative="1" as="geometry">
+            <mxPoint x="205" y="-51" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-propdev-intercom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#d79b00;" parent="1" source="propdev-boundary" target="ext-intercom" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-propdev-intercom-label" value="Управление видеодомофоном, открытие по звонку и по лицу (через мобильное приложение)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-propdev-intercom" vertex="1" connectable="0">
+          <mxGeometry x="0.5" y="-1" relative="1" as="geometry">
+            <mxPoint x="241" y="-27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-propdev-barrier" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#d79b00;" parent="1" source="propdev-boundary" target="ext-barrier" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-propdev-barrier-label" value="Управление шлагбаумом, автоматический въезд по номеру автомобиля (через мобильное приложение)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="edge-propdev-barrier" vertex="1" connectable="0">
+          <mxGeometry x="0.5" y="-1" relative="1" as="geometry">
+            <mxPoint x="271" y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
